@@ -1,0 +1,17 @@
+msgid "Yes"
+msgstr "Si"
+
+msgid "First"
+msgstr "Primero"
+
+msgid "display"
+msgstr "Inicio"
+
+msgid "Created"
+msgstr "Creado"
+
+msgid "Modified"
+msgstr "Modificado"
+
+msgid "Actions"
+msgstr "Opciones"

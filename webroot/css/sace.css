@@ -1,0 +1,35 @@
+.oculto {
+    display: none;
+}
+
+.siglas-sistema {
+	font-size: 22px; 
+	line-height: 50px;
+	text-align: center;
+	padding: 0 10px;
+	font-family: 'Open Sans', sans-serif;
+	font-weight: 400;
+	font-stretch: ultra-expanded;
+	font-style: normal;
+	height: 50px;
+	color: #FFF;
+}
+
+.logoandlogin {
+    padding-top: 50px;
+}
+
+.logoandlink img {
+    padding: 50px;
+}
+
+.showsiglas h1 {
+    position:absolute;
+    bottom:40px;
+    text-align: center;
+}
+.logoAbajo{
+	position:absolute;
+    bottom:55px;
+    right:10px;
+}
