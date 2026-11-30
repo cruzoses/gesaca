@@ -1,10 +1,10 @@
-<?php if($this->layout === 'default') : ?>
+<?php if( $this->layout === "default" ) : ?>
     <nav class="navbar navbar-static-top">
         <div class="container-fluid">
             <div class="navbar-header">
                 <a href="<?= Router::url('/')?>" class="navbar-brand siglas-sistema">
                     <i class="fa fa-graduation-cap fa-lg"></i>&nbsp;
-                    <strong><?= Configure::read('Sistema.Siglas')?></strong>
+                    <strong><?= Configure::read('Sistema.Siglas') ?></strong>
                 </a>
                 <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse">
                     <i class="fa fa-bars"></i>
@@ -155,4 +155,75 @@
             </div>
         </div>      
     </nav>
+
+<?php elseif( $this->layout === "admin") : ?>
+
+    <a href="<?= Router::url('/') ?>" class="logo">
+        <span class="logo-mini siglas-sistema visible-xs">
+            <i class="fa fa-graduation-cap fa-lg"></i>&nbsp;
+            <b><?= Configure::read('Universidad.Siglas') ?></b>
+        </span>
+        <span class="logo-lg siglas-sistema hidden-xs">
+            <i class="fa fa-graduation-cap fa-lg"></i>&nbsp;
+            <b><?= Configure::read('Sistema.Siglas') ?></b>
+        </span>
+    </a>
+
+    <nav class="navbar navbar-static-top" role="navigation">
+        <a href="#" class="sidebar-toggle" data-toggle="push-menu" role="button">
+            <span class="sr-only">Toggle navigation</span>
+        </a>
+        <span class="navbar-brand institucion hidden-xs">
+            <strong><?= Configure::read('Universidad.Nombre');?></strong>
+        </span>
+        <span class="navbar-brand siglas-sistema visible-xs">
+            <strong><?php echo Configure::read('Sistema.Siglas');?></strong>
+        </span>
+        <div class="navbar-custom-menu">
+            <ul class="nav navbar-nav">
+                <li class="dropdown user user-menu">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                        <?= $this->Html->image('site/logouptbal.png',['class' => 'user-image', 'alt' => 'User Image']) ?>
+                        <span class="hidden-xs">
+                            <?= isset($usuarioActivo) ? "UserName" : "Desarrollador" ?>
+                        </span>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li class="user-header">
+                            <?= $this->Html->image('site/usuario.jpg',['class' => 'img-circle', 'alt' => 'User Image']) ?>
+                            <p>
+                                <?= isset($usuarioActivo) ? "UserName" : "Desarrollador" ?>
+                                <small>Member since Nov. 2012</small>
+                            </p>
+                        </li>
+                        <li class="user-body">
+                            <div class="row">
+                                <div class="col-xs-4 text-center">
+                                    <a href="#">Followers</a>
+                                </div>
+                                <div class="col-xs-4 text-center">
+                                    <a href="#">Sales</a>
+                                </div>
+                                <div class="col-xs-4 text-center">
+                                    <a href="#">Friends</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="user-footer">
+                            <div class="pull-left">
+                                <a href="#" class="btn btn-default btn-flat">Profile</a>
+                            </div>
+                            <div class="pull-right">
+                                <a href="#" class="btn btn-default btn-flat">Sign out</a>
+                            </div>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#" data-toggle="control-sidebar"><i class="fa fa-gears"></i></a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
 <?php endif ; ?>

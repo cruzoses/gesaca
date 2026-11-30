@@ -16,7 +16,7 @@
 // Setup a 'default' cache configuration for use in the application.
 Cache::config('default', array('engine' => 'File'));
 
-//Configure::write('I18n.preferApp', true);
+Configure::write('I18n.preferApp', true);
 Configure::write('Config.language', 'spa');
 
 /**
