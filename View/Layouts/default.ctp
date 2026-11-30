@@ -58,10 +58,10 @@ $cakeVersion = __d('cake_dev', 'S.A.C.E. %s', Configure::version())
           					<li class="active"><?= __($this->action) ?></li>
         				</ol>
 					</section>
-					<div class="hidden-xs text-center">
+					<div class="hidden-xs text-center colorgris">
 						<h1><strong><?= Configure::read('Universidad.Nombre') ?></strong></h1>
 					</div>
-					<div class="visible-xs text-center">
+					<div class="visible-xs text-center colorgris">
 						<h1><strong><?= Configure::read('Universidad.Siglas') ?></strong></h1>
 					</div>
 					<section class="content">

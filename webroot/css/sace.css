@@ -30,11 +30,12 @@
 
 .showsiglas {
     position: absolute;
-    bottom: 50px;
+    bottom: 60px;
     left: 0;
     right: 0;
     width: 100%;
     text-align: center;
+    color: gray;
 }
 
 .showsiglas h1 {
@@ -45,4 +46,8 @@
 	position:absolute;
     bottom:55px;
     right:10px;
+}
+
+.colorgris {
+    color: gray;
 }

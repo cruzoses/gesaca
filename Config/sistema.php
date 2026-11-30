@@ -1,7 +1,7 @@
 <?php
 $config = [
     'Universidad' => [
-        'Nombre' => 'UNIVERSIDAD POLITECNICA TERRITORIAL DE BARLOVENTO',
+        'Nombre' => 'UNIVERSIDAD POLITECNICA TERRITORIAL DE BARLOVENTO ARGELIA LAYA',
         'Siglas' => 'UPTBAL',
         'Rif'    => 'G-20009566-0',
         'Telefonos' => '0234 - 323.11.71',
