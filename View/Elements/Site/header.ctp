@@ -16,9 +16,6 @@
                         <a href="<?= Router::url('/') ?>">Inicio<span class="sr-only">(current)</span></a>
                     </li>
                     <li><a href="<?= Router::url('/') ?>">Noticias</a></li>
-                    <li>
-                        <a href="<?= Router::url('/') ?>"><?= __('First') ?><span class="sr-only">(current)</span></a>
-                    </li>
                     <li class="dropdown">
                         <a href="#" class="dropdown-toggle" data-toggle="dropdown">Registro&nbsp;<span class="caret"></span></a>
                         <ul class="dropdown-menu" role="menu">

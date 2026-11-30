@@ -15,19 +15,32 @@
 	color: #FFF;
 }
 
-.logoandlogin {
-    padding-top: 50px;
+.logoandlink {
+    display: grid;
+    place-items: center;
+    height: 300px;
 }
 
 .logoandlink img {
-    padding: 50px;
+    display: block;
+    padding-top: 50px;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.showsiglas {
+    position: absolute;
+    bottom: 50px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    text-align: center;
 }
 
 .showsiglas h1 {
-    position:absolute;
-    bottom:40px;
-    text-align: center;
+    margin: 0;
 }
+
 .logoAbajo{
 	position:absolute;
     bottom:55px;

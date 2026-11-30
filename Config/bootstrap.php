@@ -17,7 +17,7 @@
 Cache::config('default', array('engine' => 'File'));
 
 //Configure::write('I18n.preferApp', true);
-Configure::write('Config.language', 'es');
+Configure::write('Config.language', 'spa');
 
 /**
  * The settings below can be used to set additional paths to models, views and controllers.
