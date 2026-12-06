@@ -1,0 +1,57 @@
+<div class="box box-solid box-purple">
+	<div class="box-header with-border">
+		<h3 class="box-title">
+			<i class="fa fa-list"></i>&nbsp;
+			Lista de <?= __('Pais'); ?>		</h3>
+		<div class="box-tools">
+			<button type="button" class="btn btn-box-tool" data-widget="collapse"><i class="fa fa-minus"></i></button>
+			<?= $this->Html->link('<i class="fa fa-close"></i>', ['action' => 'homepage'], ['class' => 'btn btn-box-tool', 'escape' => false]); ?>
+		</div>
+	</div>
+	<div class="box-body table-responsive no-padding">		
+		<table class="table table-striped table-hover table-condensed">
+			<thead>
+				<tr>
+					<th><?= $this->Paginator->sort('id'); ?></th>
+					<th><?= $this->Paginator->sort('nombre'); ?></th>
+					<th><?= $this->Paginator->sort('created'); ?></th>
+					<th><?= $this->Paginator->sort('modified'); ?></th>
+					<th class="actions text-center"><?= __('Actions'); ?></th>
+				</tr>
+			</thead>
+			<tbody>
+				<?php foreach ($pais as $pai): ?>
+					<tr>
+						<td><?= h($pai['Pai']['id']); ?>&nbsp;</td>
+						<td><?= h($pai['Pai']['nombre']); ?>&nbsp;</td>
+						<td><?= h($pai['Pai']['created']); ?>&nbsp;</td>
+						<td><?= h($pai['Pai']['modified']); ?>&nbsp;</td>
+						<td class="actions text-center">
+							<?= $this->Html->link('<i class="fa fa-eye"></i>', ['action' => 'view', $pai['Pai']['id']], ['class' => 'btn btn-info btn-xs', 'escape' => false]); ?>
+							<?= $this->Html->link('<i class="fa fa-edit"></i>', ['action' => 'edit', $pai['Pai']['id']], ['class' => 'btn btn-warning btn-xs', 'escape' => false]); ?>
+							<?= $this->Form->postLink('<i class="fa fa-trash"></i>', ['action' => 'delete', $pai['Pai']['id']], ['class' => 'btn btn-danger btn-xs', 'confirm' => __('Are you sure you want to delete # %s?', $pai['Pai']['id']), 'escape' => false]); ?>
+						</td>
+					</tr>
+				<?php endforeach; ?>
+			</tbody>
+			<tfoot>
+				<tr>
+					<td colspan="5" class="actions text-center">
+						<p><?= $this->Paginator->counter(array('format' => __('Page {:page} of {:pages}, showing {:current} records out of {:count} total, starting on record {:start}, ending on {:end}')));?></p>
+						<div class="pagination pagination-sm no-margin">
+							<?php
+								echo $this->Paginator->prev();
+								echo $this->Paginator->numbers(['size' => 'small']);
+								echo $this->Paginator->next();
+							?>
+						</div>
+					</td>
+				</tr>
+			</tfoot>
+		</table>
+	</div>
+	<div class="box-footer clearfix">
+		<?= $this->Html->link('<i class="fa fa-plus"></i>&nbsp;' . __('New') . ' ' . __('Pai'), ['action' => 'add'], ['class' => 'btn btn-success pull-left', 'escape' => false]); ?>
+		<?= $this->Html->link('<i class="fa fa-close"></i>&nbsp;Cerrar', ['action' => 'homepage'], ['class' => 'btn bg-maroon pull-right', 'escape' => false]); ?>
+	</div>
+</div>

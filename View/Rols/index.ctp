@@ -1,6 +1,8 @@
-<div class="box box-solid box-purple">
+<div class="box box-solid box-sace">
 	<div class="box-header with-border">
-		<h3 class="box-title"><?= __('Rols'); ?></h3>
+		<h3 class="box-title">
+			<i class="fa fa-list"></i>&nbsp;
+			Lista de <?= __('Rols'); ?>		</h3>
 		<div class="box-tools">
 			<button type="button" class="btn btn-box-tool" data-widget="collapse"><i class="fa fa-minus"></i></button>
 			<?= $this->Html->link('<i class="fa fa-close"></i>', ['action' => 'homepage'], ['class' => 'btn btn-box-tool', 'escape' => false]); ?>
@@ -40,9 +42,10 @@
 						<p><?= $this->Paginator->counter(array('format' => __('Page {:page} of {:pages}, showing {:current} records out of {:count} total, starting on record {:start}, ending on {:end}')));?></p>
 						<div class="pagination pagination-sm no-margin">
 							<?php
-		echo $this->Paginator->prev('<i class="fa fa-angle-left"></i>' , array(), null, ['class' => 'prev disabled btn btn-default btn-sm','escape' => false]);
-		echo $this->Paginator->next('<i class="fa fa-angle-right"></i>', array(), null, ['class' => 'next disabled btn btn-default btn-sm','escape' => false]);
-	?>
+								echo $this->Paginator->prev();
+								echo $this->Paginator->numbers(['size' => 'small']);
+								echo $this->Paginator->next();
+							?>
 						</div>
 					</td>
 				</tr>
@@ -50,7 +53,11 @@
 		</table>
 	</div>
 	<div class="box-footer clearfix">
-		<?= $this->Html->link('<i class="fa fa-plus"></i>&nbsp;' . __('New Rol'), ['action' => 'add'], ['class' => 'btn btn-success pull-left', 'escape' => false]); ?>
-		<?= $this->Html->link('<i class="fa fa-close"></i>&nbsp;Cerrar', ['action' => 'homepage'], ['class' => 'btn bg-maroon pull-right', 'escape' => false]); ?>
+		<?= $this->Html->link('<i class="fa fa-plus"></i>&nbsp;' . __('New') . ' ' . __('Rol'),
+			['action' => 'add'], ['class' => 'btn btn-success pull-left', 'escape' => false]);		
+		?>		
+		<?= $this->Html->link('<i class="fa fa-close"></i>&nbsp;Cerrar',
+			['action' => 'homepage'], ['class' => 'btn bg-maroon pull-right', 'escape' => false]);		
+		?>
 	</div>
 </div>

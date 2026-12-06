@@ -25,9 +25,9 @@
                 </span>
             </a>
             <ul class="treeview-menu">
-            <li><a href="#"><i class="fa fa-link"></i>&nbsp;Opción 1</a></li>
-            <li><a href="#"><i class="fa fa-link"></i>&nbsp;Opción 2</a></li>
-          </ul>
+                <li><a href="#"><i class="fa fa-link"></i>&nbsp;Opción 1</a></li>
+                <li><a href="#"><i class="fa fa-link"></i>&nbsp;Opción 2</a></li>
+            </ul>
         </li>
         <li class="treeview">
             <a href="#"><i class="fa fa-lock"></i>&nbsp;<span>Seguridad</span>
@@ -41,8 +41,38 @@
                         ['controller' => 'rols', 'action' => 'index'], ['escape' => false]); 
                     ?>
                 </li>    
-            <li><a href="#"><i class="fa fa-link"></i>&nbsp;Opción 2</a></li>
-          </ul>
+                <li><a href="#"><i class="fa fa-link"></i>&nbsp;Opción 2</a></li>
+            </ul>
+        </li>
+        <li class="treeview">
+            <a href="#"><i class="fa fa-globe"></i>&nbsp;<span>Zonas Geográficas</span>
+                <span class="pull-right-container">
+                    <i class="fa fa-angle-left pull-right"></i>
+                </span>
+            </a>
+            <ul class="treeview-menu">
+                <li>
+                    <?= $this->Html->link('<i class="fa fa-link"></i>&nbsp;Paises', 
+                        ['controller' => 'pais', 'action' => 'index'], ['escape' => false]); 
+                    ?>
+                </li>
+                <li>
+                    <?= $this->Html->link('<i class="fa fa-link"></i>&nbsp;Estados', 
+                        ['controller' => 'Pages', 'action' => 'display'], ['escape' => false]); 
+                    ?>
+                </li>
+                <li>
+                    <?= $this->Html->link('<i class="fa fa-link"></i>&nbsp;Municipios', 
+                        ['controller' => 'Pages', 'action' => 'display'], ['escape' => false]); 
+                    ?>
+                </li>
+                <li>
+                    <?= $this->Html->link('<i class="fa fa-link"></i>&nbsp;Parroquias', 
+                        ['controller' => 'Pages', 'action' => 'display'], ['escape' => false]); 
+                    ?>
+                </li>
+                <li><a href="#"><i class="fa fa-link"></i>&nbsp;Opción 2</a></li>
+            </ul>
         </li>
         <li>
             <a href="#"><i class="fa fa-power-off text-danger"></i>&nbsp;<span>Cerrar Sesión</span></a>

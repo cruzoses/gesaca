@@ -1,6 +1,15 @@
 msgid "Yes"
 msgstr "Si"
 
+msgid "Add"
+msgstr "Registra"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "New"
+msgstr "Nuevo"
+
 msgid "First"
 msgstr "Primero"
 

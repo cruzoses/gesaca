@@ -14,9 +14,12 @@
  * @license       https://opensource.org/licenses/mit-license.php MIT License
 */
 ?>
-<div class="box box-solid box-purple">
+<div class="box box-solid box-sace">
 	<div class="box-header with-border">
-		<h3 class="box-title"><?= "<?= __('{$pluralHumanName}'); ?>"; ?></h3>
+		<h3 class="box-title">
+			<i class="fa fa-list"></i>&nbsp;
+			<?= "Lista de <?= __('{$pluralHumanName}'); ?>"; ?>
+		</h3>
 		<div class="box-tools">
 			<button type="button" class="btn btn-box-tool" data-widget="collapse"><i class="fa fa-minus"></i></button>
 			<?= "<?= \$this->Html->link('<i class=\"fa fa-close\"></i>', ['action' => 'homepage'], ['class' => 'btn btn-box-tool', 'escape' => false]); ?>\n"; ?>
@@ -72,10 +75,10 @@
 						<div class="pagination pagination-sm no-margin">
 							<?php
 								echo "<?php\n";
-								echo "\t\techo \$this->Paginator->prev('<i class=\"fa fa-angle-left\"></i>' , array(), null, ['class' => 'prev disabled btn btn-default btn-sm','escape' => false]);\n";
-								//echo "\t\techo \$this->Paginator->numbers(array('separator' => ''));\n";
-								echo "\t\techo \$this->Paginator->next('<i class=\"fa fa-angle-right\"></i>', array(), null, ['class' => 'next disabled btn btn-default btn-sm','escape' => false]);\n";
-								echo "\t?>\n";
+								echo "\t\t\t\t\t\t\t\techo \$this->Paginator->prev();\n";
+								echo "\t\t\t\t\t\t\t\techo \$this->Paginator->numbers(['size' => 'small']);\n";
+								echo "\t\t\t\t\t\t\t\techo \$this->Paginator->next();\n";
+								echo "\t\t\t\t\t\t\t?>\n";
 							?>
 						</div>
 					</td>
@@ -84,7 +87,13 @@
 		</table>
 	</div>
 	<div class="box-footer clearfix">
-		<?= "<?= \$this->Html->link('<i class=\"fa fa-plus\"></i>&nbsp;' . __('New {$singularHumanName}'), ['action' => 'add'], ['class' => 'btn btn-success pull-left', 'escape' => false]); ?>\n"; ?>
-		<?= "<?= \$this->Html->link('<i class=\"fa fa-close\"></i>&nbsp;Cerrar', ['action' => 'homepage'], ['class' => 'btn bg-maroon pull-right', 'escape' => false]); ?>\n"; ?>
+		<?= "<?= \$this->Html->link('<i class=\"fa fa-plus\"></i>&nbsp;' . __('New') . ' ' . __('{$singularHumanName}'),
+			['action' => 'add'], ['class' => 'btn btn-success pull-left', 'escape' => false]);"; 
+		?>
+		<?= "\n\t\t?>" ?>
+		<?= "\n\t\t<?= \$this->Html->link('<i class=\"fa fa-close\"></i>&nbsp;Cerrar',
+			['action' => 'homepage'], ['class' => 'btn bg-maroon pull-right', 'escape' => false]);"; 
+		?>
+		<?= "\n\t\t?>\n" ?>
 	</div>
 </div>
