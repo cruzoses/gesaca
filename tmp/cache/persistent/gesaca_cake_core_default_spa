@@ -1,2 +1,2 @@
-1796009103
-a:1:{s:11:"LC_MESSAGES";a:7:{s:3:"Yes";a:1:{s:0:"";s:2:"Si";}s:5:"First";a:1:{s:0:"";s:7:"Primero";}s:7:"display";a:1:{s:0:"";s:6:"Inicio";}s:7:"Created";a:1:{s:0:"";s:6:"Creado";}s:8:"Modified";a:1:{s:0:"";s:10:"Modificado";}s:7:"Actions";a:1:{s:0:"";s:8:"Opciones";}s:10:"%po-header";a:1:{s:0:"";s:0:"";}}}
+1796589489
+a:1:{s:11:"LC_MESSAGES";a:8:{s:3:"Yes";a:1:{s:0:"";s:2:"Si";}s:5:"First";a:1:{s:0:"";s:7:"Primero";}s:7:"display";a:1:{s:0:"";s:6:"Inicio";}s:7:"Created";a:1:{s:0:"";s:6:"Creado";}s:8:"Modified";a:1:{s:0:"";s:10:"Modificado";}s:7:"Actions";a:1:{s:0:"";s:8:"Opciones";}s:121:"Page {:page} of {:pages}, showing {:current} records out of {:count} total, starting on record {:start}, ending on {:end}";a:1:{s:0:"";s:143:"Página {:page} de {:pages}, que muestra {:current} registros de un total de {:count}, comenzando en el registro {:start}, terminando en {:end}";}s:10:"%po-header";a:1:{s:0:"";s:0:"";}}}

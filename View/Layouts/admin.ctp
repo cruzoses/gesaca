@@ -75,7 +75,7 @@ $cakeVersion = __d('cake_dev', 'S.A.C.E. %s', Configure::version())
 			echo $this->Html->script('sace.js');
 			echo $this->fetch('script');
 		?>
-		<?php echo $this->element('sql_dump'); ?>
+		<?php //echo $this->element('sql_dump'); ?>
 		<script type="text/javascript">
 			var basePath = "<?= Router::url('/');?>"
 			DateAndTime();

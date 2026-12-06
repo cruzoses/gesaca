@@ -29,6 +29,21 @@
             <li><a href="#"><i class="fa fa-link"></i>&nbsp;Opción 2</a></li>
           </ul>
         </li>
+        <li class="treeview">
+            <a href="#"><i class="fa fa-lock"></i>&nbsp;<span>Seguridad</span>
+                <span class="pull-right-container">
+                    <i class="fa fa-angle-left pull-right"></i>
+                </span>
+            </a>
+            <ul class="treeview-menu">
+                <li>
+                    <?= $this->Html->link('<i class="fa fa-link"></i>&nbsp;Rols de Usuarios', 
+                        ['controller' => 'rols', 'action' => 'index'], ['escape' => false]); 
+                    ?>
+                </li>    
+            <li><a href="#"><i class="fa fa-link"></i>&nbsp;Opción 2</a></li>
+          </ul>
+        </li>
         <li>
             <a href="#"><i class="fa fa-power-off text-danger"></i>&nbsp;<span>Cerrar Sesión</span></a>
         </li>

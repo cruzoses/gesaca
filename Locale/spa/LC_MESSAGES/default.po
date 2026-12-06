@@ -15,3 +15,6 @@ msgstr "Modificado"
 
 msgid "Actions"
 msgstr "Opciones"
+
+msgid "Page {:page} of {:pages}, showing {:current} records out of {:count} total, starting on record {:start}, ending on {:end}"
+msgstr "Página {:page} de {:pages}, que muestra {:current} registros de un total de {:count}, comenzando en el registro {:start}, terminando en {:end}"

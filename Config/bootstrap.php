@@ -62,6 +62,7 @@ Configure::write('Config.language', 'spa');
 */
 
 CakePlugin::load('DebugKit');
+CakePlugin::load('Bootstrap3');
 
 /**
  * You can attach event listeners to the request lifecycle as Dispatcher Filter . By default CakePHP bundles two filters:

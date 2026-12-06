@@ -23,8 +23,20 @@ App::uses('Controller', 'Controller');
 */
 class AppController extends Controller 
 {
+    public $helpers = [
+        'Html' => ['className' => 'Bootstrap3.BootstrapHtml'],
+        'Form' => ['className' => 'Bootstrap3.BootstrapForm'],
+        'Paginator' => ['className' => 'Bootstrap3.BootstrapPaginator'],
+    ];
+        
     public function beforeFilter()
     {
+        parent::beforeFilter();
         $this->layout = "admin";
+    }
+
+    public function homepage()
+    {
+        return $this->redirect(array('controller' => 'pages', 'action' => 'display', 'index'));
     }
 }

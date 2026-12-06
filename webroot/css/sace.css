@@ -74,3 +74,22 @@
     color:#FFF !important;
     text-align: center;
 }
+
+.box.box-purple {
+	border-top-color: #995ca8;
+}
+
+.box.box-solid.box-purple {
+	border: 1px solid #995ca8;
+}
+
+.box.box-solid.box-purple > .box-header {
+	color: #fff;
+	background: #995ca8;
+	background-color: #995ca8;
+}
+
+.box.box-solid.box-purple > .box-header a,
+.box.box-solid.box-purple > .box-header .btn {
+	color: #fff;
+}
